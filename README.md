@@ -8,7 +8,7 @@ HTML estático publicado con GitHub Pages desde `main`; sin compilación ni depe
 | Archivo | Contenido |
 |---|---|
 | `index.html` | Portada |
-| `pivettrack.html` | Producto, mediciones, videos, precios y SLA |
+| `pivettrack.html` | Redirige a https://www.pivettrack.com/ (la landing vive desde el 1-dic-2026 en el repo `pivettrack-web`); `en/pivettrack.html` redirige a `/en/` |
 | `contacto.html` | Formulario de contacto |
 | `sobre-mi.html` | Trayectoria y forma de trabajo |
 | `appsheet-demos.html` | Micro apps hechas con AppSheet |
@@ -24,7 +24,7 @@ HTML estático publicado con GitHub Pages desde `main`; sin compilación ni depe
 - `assets/legado.css` y `assets/secundarias.css`: llevan a ese diseño las páginas que arman su contenido con JavaScript.
 - `style.css`: lo siguen usando las páginas de `legal/`.
 
-El idioma se guarda en `localStorage` con la clave `homeLang`. Portada, PivetTrack y Sobre mí tienen una URL por idioma (`/` y `/en/`), unidas con `hreflang`: un cambio de texto hay que hacerlo en las dos. Contacto y las páginas que arman su contenido con JavaScript cambian de idioma en la misma URL.
+El idioma se guarda en `localStorage` con la clave `homeLang`. Portada y Sobre mí tienen una URL por idioma (`/` y `/en/`), unidas con `hreflang`: un cambio de texto hay que hacerlo en las dos. Contacto y las páginas que arman su contenido con JavaScript cambian de idioma en la misma URL.
 
 ## Formulario de contacto
 
