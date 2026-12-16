@@ -35,14 +35,15 @@
     <div class="lg-top"><a href="./">← Documentos legales</a><a href="privacy.html">English</a></div>
 <h1>Política de Privacidad — PivetTrack</h1>
 <p><strong>Responsable de esta política:</strong> PIVET DIGITAL AUTOMATIONS LLC («Pivet», «nosotros»), sociedad de responsabilidad limitada organizada bajo las leyes del Estado de Florida, Estados Unidos.
-<strong>Versión:</strong> 1.2 — 4 de noviembre de 2026.</p>
+<strong>Versión:</strong> 1.3 — 16 de diciembre de 2026.</p>
 <hr />
 <h2>1. Alcance</h2>
 <p>Esta política explica qué datos personales trata Pivet en relación con:</p>
 <ul>
 <li><strong>PivetTrack</strong>, el sistema de gestión de inventario y almacenes (WMS) que Pivet ofrece como servicio (SaaS) a empresas («Clientes»);</li>
 <li>el <strong>Portal de Pedidos B2B</strong> de PivetTrack, que un Cliente puede habilitar para que sus propios compradores le envíen pedidos;</li>
-<li>la <strong>API B2B</strong> de PivetTrack, por la que los sistemas de los compradores de un Cliente se integran con su instancia; y</li>
+<li>la <strong>API B2B</strong> de PivetTrack, por la que los sistemas de los compradores de un Cliente se integran con su instancia;</li>
+<li>la <strong>demostración en línea</strong> de PivetTrack, a la que se entra sólo por invitación (sección 3.12); y</li>
 <li>el sitio web público <strong>www.raulpivet.com/pivettrack.html</strong>.</li>
 </ul>
 <p>PivetTrack se contrata exclusivamente entre empresas. Esta política no regula la relación entre un Cliente y sus propios compradores, empleados o proveedores: esa relación la rige la política de privacidad del propio Cliente.</p>
@@ -50,7 +51,7 @@
 <p>Pivet trata datos personales en dos calidades distintas, y conviene distinguirlas.</p>
 <p><strong>Como encargado del tratamiento (<em>processor</em>).</strong> Todo lo que vive dentro de la instancia de PivetTrack de un Cliente —las cuentas de sus usuarios internos, las cuentas de sus compradores en el Portal B2B, los contactos de sus clientes y proveedores, sus pedidos y sus movimientos de inventario— lo trata Pivet <strong>por cuenta y según las instrucciones del Cliente</strong>, quien es el responsable (<em>controller</em>) de esos datos. Es el mismo criterio del Acuerdo de Nivel de Servicio de PivetTrack, que define a Pivet como custodio técnico (<em>data processor</em>) de los datos del Cliente.</p>
 <p><strong>El caso del Portal B2B, de forma expresa.</strong> Las personas que usan el Portal de Pedidos B2B <strong>no son clientes de Pivet</strong>: son compradores de nuestros Clientes. Pivet no los elige, no los contacta por cuenta propia y no usa sus datos para ningún fin propio. El Cliente decide a quién da acceso, es quien debe informar a sus compradores sobre el tratamiento de sus datos y contar con una base legal para ello, y es el destinatario de las solicitudes que esas personas quieran ejercer (sección 10). Pivet actúa allí únicamente como encargado del tratamiento.</p>
-<p><strong>Como responsable del tratamiento (<em>controller</em>).</strong> Pivet decide por sí misma sobre un conjunto acotado de datos: los de los visitantes del sitio web www.raulpivet.com/pivettrack.html, los de las personas que nos escriben para conocer el producto, y los datos de contacto y facturación de los representantes de nuestros Clientes, que usamos para administrar la relación comercial.</p>
+<p><strong>Como responsable del tratamiento (<em>controller</em>).</strong> Pivet decide por sí misma sobre un conjunto acotado de datos: los de los visitantes del sitio web www.raulpivet.com/pivettrack.html, los de las personas que nos escriben para conocer el producto, los de quienes reciben una cuenta de prueba en la demostración en línea, y los datos de contacto y facturación de los representantes de nuestros Clientes, que usamos para administrar la relación comercial.</p>
 <h2>3. Datos que tratamos y para qué</h2>
 <h3>3.1. Usuarios internos de PivetTrack (personal del Cliente)</h3>
 <ul>
@@ -76,7 +77,7 @@
 <h3>3.5. Seguridad y prevención de abuso</h3>
 <ul>
 <li><strong>Dirección IP:</strong> la aplicación obtiene la IP real del visitante a partir de la cabecera que escribe el proxy de borde de la infraestructura. La usa para limitar intentos de acceso y peticiones (<em>rate limiting</em>), para bloquear temporalmente ataques de fuerza bruta y para la bitácora de auditoría.</li>
-<li><strong>Registro de accesos al panel interno:</strong> de cada intento de inicio de sesión, exitoso o fallido, se registran el nombre de usuario, la IP, el agente de usuario (<em>user agent</em>) del navegador, la ruta y la fecha y hora. Tras cinco intentos fallidos el acceso se bloquea temporalmente (30 minutos, según la configuración por defecto).</li>
+<li><strong>Registro de accesos al panel interno:</strong> de cada intento de inicio de sesión, exitoso o fallido, se registran el nombre de usuario, la IP, el agente de usuario (<em>user agent</em>) del navegador, la ruta y la fecha y hora. Tras cinco intentos fallidos el acceso se bloquea temporalmente (15 minutos, según la configuración por defecto).</li>
 <li><strong>Portal B2B:</strong> los intentos fallidos se cuentan por la combinación de correo electrónico e IP; el contador se guarda bajo una huella (<em>hash</em> SHA‑256) de esa combinación y vence con su ventana de tiempo.</li>
 </ul>
 <p><strong>Finalidad:</strong> proteger las cuentas y la plataforma frente a accesos no autorizados.</p>
@@ -116,9 +117,19 @@
 <li>No usamos los datos de las instancias de nuestros Clientes con fines publicitarios ni para fines propios.</li>
 <li>La aplicación PivetTrack (panel interno y Portal B2B) <strong>no carga scripts de terceros ni herramientas de analítica</strong>: su política de seguridad de contenido sólo admite recursos servidos por la propia instancia.</li>
 </ul>
+<h3>3.12. Cuentas de prueba de la demostración en línea</h3>
+<p>La demostración es una instancia de Pivet, separada de las de nuestros Clientes y con datos inventados. La usan personas interesadas en el producto, a las que les damos una cuenta de prueba por invitación. De esos datos Pivet es el <strong>responsable</strong>.</p>
+<ul>
+<li><strong>Datos de la cuenta:</strong> nombre, empresa, correo electrónico e idioma de la persona invitada; quién creó la cuenta; y las fechas de alta, de la última invitación, de vencimiento y del último ingreso.</li>
+<li><strong>Quién los ve:</strong> sólo los administradores de Pivet. Dentro de la demostración, la persona aparece con un seudónimo (por ejemplo, «prospecto-0007»), que es lo que ven los demás invitados.</li>
+<li><strong>Contraseña:</strong> la elige la persona desde un enlace de un solo uso que vence a las 72 horas. Se guarda sólo su <em>hash</em>. En estas cuentas no se pide el segundo factor de autenticación.</li>
+<li><strong>Registros de seguridad:</strong> los mismos de las secciones 3.4 y 3.5, incluida la dirección IP, a nombre del seudónimo.</li>
+<li><strong>Lo que se carga en la demostración:</strong> es compartida. Otras personas invitadas pueden ver los documentos y datos que usted cargue, que se borran cuando la demostración vuelve a su punto de partida, al menos una vez por día. No cargue datos personales ni información confidencial.</li>
+</ul>
+<p><strong>Finalidad:</strong> que la persona conozca el producto antes de contratarlo, saber si pudo entrar, acompañarla en la prueba y dar seguimiento a su interés en el producto. No usamos estos datos para ningún otro fin. El plazo de conservación está en la sección 8.</p>
 <h2>4. Bases legales y normativa aplicable</h2>
 <p>Tratamos los datos conforme a las leyes de los Estados Unidos y del Estado de Florida que resulten aplicables, incluida la obligación de notificar incidentes de seguridad que establece la <em>Florida Information Protection Act</em>. Esta política no afirma el cumplimiento de ninguna otra norma en particular; si un Cliente necesita compromisos adicionales por la normativa que le aplica, los acordamos por escrito (sección 14).</p>
-<p>En términos generales, tratamos los datos para prestar el servicio contratado por el Cliente, para proteger la seguridad de la plataforma y, en el caso del sitio web y del contacto comercial, por nuestro interés en responder consultas y medir el uso del sitio.</p>
+<p>En términos generales, tratamos los datos para prestar el servicio contratado por el Cliente, para proteger la seguridad de la plataforma y, en el caso del sitio web, del contacto comercial y de las cuentas de prueba, por nuestro interés en responder consultas, mostrar el producto y medir el uso del sitio.</p>
 <h2>5. Dónde se alojan los datos: una instancia dedicada por Cliente</h2>
 <p>PivetTrack es <strong>single-tenant</strong>: cada Cliente recibe su propia instancia aislada, compuesta por un proyecto propio en <strong>Railway</strong> (donde corre la aplicación) y un proyecto propio en <strong>Supabase</strong> (base de datos PostgreSQL), en cuentas a nombre de Pivet. Los datos de un Cliente no comparten base de datos con los de ningún otro: el aislamiento entre Clientes es de infraestructura.</p>
 <ul>
@@ -127,6 +138,7 @@
 <li><strong>Cifrado en reposo:</strong> la aplicación cifra por sí misma los secretos que debe poder leer (sección 9). El cifrado del almacenamiento de la base de datos depende de Supabase, según su documentación de seguridad vigente, y no es un compromiso propio de Pivet.</li>
 <li><strong>Respaldos:</strong> la base de datos de cada instancia tiene un respaldo automático diario que se conserva siete (7) días.</li>
 </ul>
+<p><strong>La demostración en línea</strong> (sección 3.12) es otra instancia aparte. Su aplicación y su base de datos corren en Railway, en la región este de EE. UU.; no usa Supabase ni tiene respaldos automáticos.</p>
 <h2>6. Proveedores que intervienen (subencargados)</h2>
 <table>
 <thead>
@@ -139,8 +151,8 @@
 <tbody>
 <tr>
 <td>Railway</td>
-<td>Ejecutar la aplicación de cada instancia</td>
-<td>Todo el tráfico de la aplicación y sus registros de servicio</td>
+<td>Ejecutar la aplicación de cada instancia; en la demostración en línea, también su base de datos</td>
+<td>Todo el tráfico de la aplicación y sus registros de servicio; en la demostración, además, sus datos</td>
 </tr>
 <tr>
 <td>Supabase</td>
@@ -200,14 +212,15 @@
 <li><strong>Exportaciones:</strong> 24 horas (sección 3.8).</li>
 <li><strong>Registros de servicio de la infraestructura:</strong> Railway los conserva siete (7) días.</li>
 <li><strong>Sitio web y contacto comercial:</strong> los datos de Google Analytics, catorce (14) meses; los correos de contacto comercial, dos (2) años desde el último intercambio.</li>
+<li><strong>Cuentas de prueba de la demostración:</strong> el acceso dura siete (7) días, que podemos extender. El nombre, la empresa y el correo se borran noventa (90) días después de que vence, o antes si la persona lo pide. El seudónimo y los registros de seguridad asociados a él se conservan mientras la demostración exista.</li>
 </ul>
 <h2>9. Seguridad</h2>
-<p>Entre otras medidas: contraseñas sólo como <em>hash</em>; segundo factor obligatorio para los roles administrativos; secretos del segundo factor y de los webhooks cifrados en la base de datos; secretos de API sólo como <em>hash</em>; límite de intentos y bloqueo temporal ante fuerza bruta; cierre de sesión por inactividad; cookies sólo por HTTPS; política de seguridad de contenido restrictiva; control de acceso por rol; y registro inmutable de movimientos y de acciones administrativas.</p>
+<p>Entre otras medidas: contraseñas sólo como <em>hash</em>; segundo factor obligatorio para los roles administrativos, salvo en las cuentas de prueba de la demostración; secretos del segundo factor y de los webhooks cifrados en la base de datos; secretos de API sólo como <em>hash</em>; límite de intentos y bloqueo temporal ante fuerza bruta; cierre de sesión por inactividad; cookies sólo por HTTPS; política de seguridad de contenido restrictiva; control de acceso por rol; y registro inmutable de movimientos y de acciones administrativas.</p>
 <p>Ningún sistema es infalible. La seguridad del acceso también depende de que cada usuario cuide sus credenciales.</p>
 <h2>10. Derechos de las personas</h2>
 <p><strong>Si sus datos están en la instancia de un Cliente</strong> —porque usted es usuario interno de una empresa que usa PivetTrack o comprador en su Portal B2B—, la empresa es la responsable de sus datos: dirija a ella sus solicitudes de acceso, rectificación, eliminación u otras. Si nos escribe directamente, trasladaremos su solicitud al Cliente que corresponda y lo asistiremos en lo que nos pida para responderla.</p>
 <p>Tenga presente que, por diseño, los registros de movimientos y de auditoría no se modifican ni se eliminan, y que las cuentas se desactivan en lugar de borrarse; por eso, la eliminación de algunos datos puede no ser posible mientras la instancia exista.</p>
-<p><strong>Si sus datos los tratamos como responsables</strong> (sitio web, contacto o relación comercial), puede pedirnos acceso, rectificación o eliminación escribiendo a la dirección de la sección 13. Respondemos en un plazo de cuarenta y cinco (45) días y, para proteger sus datos, verificamos su identidad por el mismo correo electrónico que tenemos registrado.</p>
+<p><strong>Si sus datos los tratamos como responsables</strong> (sitio web, contacto, cuentas de prueba o relación comercial), puede pedirnos acceso, rectificación o eliminación escribiendo a la dirección de la sección 13. Respondemos en un plazo de cuarenta y cinco (45) días y, para proteger sus datos, verificamos su identidad por el mismo correo electrónico que tenemos registrado.</p>
 <h2>11. Incidentes de seguridad</h2>
 <p>Si confirmamos una vulneración de seguridad en la infraestructura bajo nuestro control que exponga datos de un Cliente, se lo notificaremos en un plazo no mayor a setenta y dos (72) horas desde la confirmación, conforme al Acuerdo de Nivel de Servicio. Como responsable de esos datos, el Cliente decide la notificación a las personas afectadas, con la asistencia que razonablemente nos pida.</p>
 <h2>12. Menores de edad</h2>
