@@ -35,14 +35,15 @@
     <div class="lg-top"><a href="./">← Legal documents</a><a href="privacidad.html">Español</a></div>
 <h1>Privacy Policy — PivetTrack</h1>
 <p><strong>Responsible for this policy:</strong> PIVET DIGITAL AUTOMATIONS LLC ("Pivet", "we", "us"), a limited liability company organized under the laws of the State of Florida, United States.
-<strong>Version:</strong> 1.2 — November 4, 2026.</p>
+<strong>Version:</strong> 1.3 — December 16, 2026.</p>
 <hr />
 <h2>1. Scope</h2>
 <p>This policy explains what personal data Pivet processes in connection with:</p>
 <ul>
 <li><strong>PivetTrack</strong>, the inventory and warehouse management system (WMS) that Pivet provides as a service (SaaS) to businesses ("Clients");</li>
 <li>the PivetTrack <strong>B2B Ordering Portal</strong>, which a Client can enable so that its own buyers can send it orders;</li>
-<li>the PivetTrack <strong>B2B API</strong>, through which the systems of a Client's buyers integrate with the Client's instance; and</li>
+<li>the PivetTrack <strong>B2B API</strong>, through which the systems of a Client's buyers integrate with the Client's instance;</li>
+<li>the PivetTrack <strong>online demo</strong>, which is open by invitation only (Section 3.12); and</li>
 <li>the public website <strong>www.raulpivet.com/pivettrack.html</strong>.</li>
 </ul>
 <p>PivetTrack is contracted strictly business to business. This policy does not govern the relationship between a Client and its own buyers, employees or suppliers: that relationship is governed by the Client's own privacy policy.</p>
@@ -50,7 +51,7 @@
 <p>Pivet processes personal data in two different capacities, and the difference matters.</p>
 <p><strong>As a processor.</strong> Everything that lives inside a Client's PivetTrack instance —its internal users' accounts, its buyers' B2B Portal accounts, the contacts of its customers and suppliers, its orders and its inventory movements— is processed by Pivet <strong>on behalf of, and on the instructions of, the Client</strong>, who is the controller of that data. This is the same approach taken in the PivetTrack Service Level Agreement, which defines Pivet as the technical custodian (data processor) of the Client's data.</p>
 <p><strong>The B2B Portal, expressly.</strong> The people who use the B2B Ordering Portal <strong>are not Pivet's customers</strong>: they are our Clients' buyers. Pivet does not choose them, does not contact them on its own behalf and does not use their data for any purpose of its own. The Client decides who gets access, is responsible for informing its buyers about the processing of their data and for having a legal basis for it, and is the recipient of any requests those individuals wish to make (Section 10). Pivet acts there solely as a processor.</p>
-<p><strong>As a controller.</strong> Pivet decides on its own about a limited set of data: that of visitors to the www.raulpivet.com/pivettrack.html website, that of people who write to us to learn about the product, and the contact and billing details of our Clients' representatives, which we use to manage the business relationship.</p>
+<p><strong>As a controller.</strong> Pivet decides on its own about a limited set of data: that of visitors to the www.raulpivet.com/pivettrack.html website, that of people who write to us to learn about the product, that of people who receive a trial account in the online demo, and the contact and billing details of our Clients' representatives, which we use to manage the business relationship.</p>
 <h2>3. Data we process and why</h2>
 <h3>3.1. PivetTrack internal users (the Client's staff)</h3>
 <ul>
@@ -76,7 +77,7 @@
 <h3>3.5. Security and abuse prevention</h3>
 <ul>
 <li><strong>IP address:</strong> the application obtains the visitor's real IP address from the header written by the infrastructure's edge proxy. It uses it to limit login attempts and requests (rate limiting), to temporarily block brute-force attacks, and for the audit log.</li>
-<li><strong>Internal panel access log:</strong> for each login attempt, successful or not, the username, IP address, browser user agent, path, and date and time are recorded. After five failed attempts, access is temporarily locked (30 minutes, under the default configuration).</li>
+<li><strong>Internal panel access log:</strong> for each login attempt, successful or not, the username, IP address, browser user agent, path, and date and time are recorded. After five failed attempts, access is temporarily locked (15 minutes, under the default configuration).</li>
 <li><strong>B2B Portal:</strong> failed attempts are counted per combination of email address and IP address; the counter is stored under a fingerprint (SHA‑256 hash) of that combination and expires with its time window.</li>
 </ul>
 <p><strong>Purpose:</strong> to protect accounts and the platform against unauthorized access.</p>
@@ -116,9 +117,19 @@
 <li>We do not use the data in our Clients' instances for advertising or for any purpose of our own.</li>
 <li>The PivetTrack application (internal panel and B2B Portal) <strong>loads no third-party scripts or analytics tools</strong>: its content security policy only allows resources served by the instance itself.</li>
 </ul>
+<h3>3.12. Trial accounts in the online demo</h3>
+<p>The demo is a Pivet instance, separate from our Clients' instances and filled with made-up data. It is used by people interested in the product, to whom we give a trial account by invitation. Pivet is the <strong>controller</strong> of that data.</p>
+<ul>
+<li><strong>Account data:</strong> name, company, email address and language of the person invited; who created the account; and the creation, latest invitation, expiration and last login dates.</li>
+<li><strong>Who can see it:</strong> only Pivet's administrators. Inside the demo, the person appears under a pseudonym (for example, "prospecto-0007"), which is what the other guests see.</li>
+<li><strong>Password:</strong> the person chooses it from a single-use link that expires after 72 hours. Only its hash is stored. These accounts are not asked for a second authentication factor.</li>
+<li><strong>Security records:</strong> the same as in Sections 3.4 and 3.5, including the IP address, under the pseudonym.</li>
+<li><strong>What you enter in the demo:</strong> the demo is shared. Other guests can see the documents and data you enter, which are deleted when the demo returns to its starting point, at least once a day. Do not enter personal data or confidential information.</li>
+</ul>
+<p><strong>Purpose:</strong> to let the person try the product before contracting it, to know whether they were able to log in, to assist them during the trial, and to follow up on their interest in the product. We do not use this data for any other purpose. The retention period is in Section 8.</p>
 <h2>4. Legal bases and applicable law</h2>
 <p>We process data in accordance with the applicable laws of the United States and of the State of Florida, including the security breach notification duty set out in the <em>Florida Information Protection Act</em>. This policy does not claim compliance with any other particular law; if a Client needs additional commitments because of the laws that apply to it, we agree on them in writing (Section 14).</p>
-<p>In general terms, we process data to provide the service contracted by the Client, to protect the security of the platform and, for the website and business contact, based on our interest in answering inquiries and measuring use of the site.</p>
+<p>In general terms, we process data to provide the service contracted by the Client, to protect the security of the platform and, for the website, business contact and trial accounts, based on our interest in answering inquiries, showing the product and measuring use of the site.</p>
 <h2>5. Where data is hosted: one dedicated instance per Client</h2>
 <p>PivetTrack is <strong>single-tenant</strong>: each Client receives its own isolated instance, made up of its own project on <strong>Railway</strong> (where the application runs) and its own project on <strong>Supabase</strong> (PostgreSQL database), in accounts in Pivet's name. A Client's data does not share a database with any other Client's: isolation between Clients is at the infrastructure level.</p>
 <ul>
@@ -127,6 +138,7 @@
 <li><strong>Encryption at rest:</strong> the application itself encrypts the secrets it must be able to read (Section 9). Encryption of the database storage depends on Supabase, as described in its current security documentation, and is not a commitment of Pivet's own.</li>
 <li><strong>Backups:</strong> each instance's database has an automatic daily backup, retained for seven (7) days.</li>
 </ul>
+<p><strong>The online demo</strong> (Section 3.12) is another, separate instance. Its application and its database run on Railway, in the U.S. East region; it does not use Supabase and has no automatic backups.</p>
 <h2>6. Providers involved (sub-processors)</h2>
 <table>
 <thead>
@@ -139,8 +151,8 @@
 <tbody>
 <tr>
 <td>Railway</td>
-<td>Running each instance's application</td>
-<td>All application traffic and its service logs</td>
+<td>Running each instance's application; in the online demo, also its database</td>
+<td>All application traffic and its service logs; in the demo, its data as well</td>
 </tr>
 <tr>
 <td>Supabase</td>
@@ -200,14 +212,15 @@
 <li><strong>Exports:</strong> 24 hours (Section 3.8).</li>
 <li><strong>Infrastructure service logs:</strong> Railway keeps them for seven (7) days.</li>
 <li><strong>Website and business contact:</strong> Google Analytics data, fourteen (14) months; business contact emails, two (2) years from the last exchange.</li>
+<li><strong>Trial accounts in the demo:</strong> access lasts seven (7) days, which we may extend. The name, company and email are deleted ninety (90) days after it expires, or earlier if the person asks. The pseudonym and the security records associated with it are kept while the demo exists.</li>
 </ul>
 <h2>9. Security</h2>
-<p>Among other measures: passwords stored only as hashes; a mandatory second factor for administrative roles; second-factor and webhook secrets encrypted in the database; API secrets stored only as hashes; login attempt limits and temporary lockout against brute force; inactivity logout; HTTPS-only cookies; a restrictive content security policy; role-based access control; and an immutable record of movements and administrative actions.</p>
+<p>Among other measures: passwords stored only as hashes; a mandatory second factor for administrative roles, except in the demo's trial accounts; second-factor and webhook secrets encrypted in the database; API secrets stored only as hashes; login attempt limits and temporary lockout against brute force; inactivity logout; HTTPS-only cookies; a restrictive content security policy; role-based access control; and an immutable record of movements and administrative actions.</p>
 <p>No system is infallible. Access security also depends on each user safeguarding their credentials.</p>
 <h2>10. Individuals' rights</h2>
 <p><strong>If your data is in a Client's instance</strong> —because you are an internal user at a company that uses PivetTrack, or a buyer on its B2B Portal—, that company is the controller of your data: please direct your access, correction, deletion or other requests to it. If you write to us directly, we will forward your request to the relevant Client and assist it with whatever it asks of us in order to respond.</p>
 <p>Please note that, by design, movement and audit records are neither modified nor deleted, and accounts are deactivated rather than deleted; as a result, deleting some data may not be possible while the instance exists.</p>
-<p><strong>If we process your data as a controller</strong> (website, contact or business relationship), you may ask us for access, correction or deletion by writing to the address in Section 13. We respond within forty-five (45) days and, to protect your data, we verify your identity through the same email address we have on record.</p>
+<p><strong>If we process your data as a controller</strong> (website, contact, trial accounts or business relationship), you may ask us for access, correction or deletion by writing to the address in Section 13. We respond within forty-five (45) days and, to protect your data, we verify your identity through the same email address we have on record.</p>
 <h2>11. Security incidents</h2>
 <p>If we confirm a security breach in the infrastructure under our control that exposes a Client's data, we will notify the Client within no more than seventy-two (72) hours of confirmation, in accordance with the Service Level Agreement. As the controller of that data, the Client decides on notifying the affected individuals, with the assistance it reasonably requests from us.</p>
 <h2>12. Minors</h2>
