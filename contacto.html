@@ -32,7 +32,8 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@700;800&family=IBM+Plex+Sans+Condensed:wght@500;700&family=IBM+Plex+Sans:wght@400;500;600&display=swap">
   <link rel="stylesheet" href="assets/site.css">
-  <script>(function(){var l;try{l=localStorage.getItem('homeLang')}catch(e){}document.documentElement.lang=l==='en'?'en':'es'})();</script>
+  <!-- El idioma viene en ?lang= cuando se llega desde www.pivettrack.com (otro dominio, otra memoria); si no, el último que se eligió aquí. -->
+  <script>(function(){var l=new URLSearchParams(location.search).get('lang');try{if(l==='es'||l==='en'){localStorage.setItem('homeLang',l)}else{l=localStorage.getItem('homeLang')}}catch(e){}document.documentElement.lang=l==='en'?'en':'es'})();</script>
   <script src="assets/site.js" defer></script>
 </head>
 <body>
@@ -163,7 +164,8 @@
     }
   };
 
-  let lang = localStorage.getItem('homeLang') || localStorage.getItem('aboutLang') || 'es';
+  const langPedido = new URLSearchParams(location.search).get('lang');
+  let lang = langPedido === 'es' || langPedido === 'en' ? langPedido : localStorage.getItem('homeLang') || localStorage.getItem('aboutLang') || 'es';
 
   function sanitizeMessage(text) {
     return text
@@ -299,6 +301,7 @@
     lang = lang === 'es' ? 'en' : 'es';
     document.documentElement.lang = lang;
     localStorage.setItem('homeLang', lang);
+    const url = new URL(location.href); url.searchParams.set('lang', lang); history.replaceState(null, '', url);
     render();
   }
 
